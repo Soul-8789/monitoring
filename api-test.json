@@ -1,0 +1,40 @@
+[ {
+  "id" : "2bcf1df1-7636-4c66-ae2c-ece7123eb180",
+  "name" : "Single Monitor Example",
+  "frequencySeconds" : 30,
+  "enabled" : false,
+  "steps" : [ {
+    "stepOrder" : 1,
+    "name" : "Step 1",
+    "method" : "GET",
+    "url" : "https://jsonplaceholder.typicode.com/todos/1",
+    "headers" : { },
+    "body" : { },
+    "assertions" : { },
+    "extractors" : { }
+  } ]
+}, {
+  "id" : "f2fd066a-b60f-4d56-98c8-e072182febe6",
+  "name" : "Multi-Step Monitor Example",
+  "frequencySeconds" : 60,
+  "enabled" : false,
+  "steps" : [ {
+    "stepOrder" : 1,
+    "name" : "Step 1",
+    "method" : "GET",
+    "url" : "https://jsonplaceholder.typicode.com/todos/1",
+    "headers" : { },
+    "body" : { },
+    "assertions" : { },
+    "extractors" : { }
+  }, {
+    "stepOrder" : 2,
+    "name" : "Step 2",
+    "method" : "GET",
+    "url" : "https://jsonplaceholder.typicode.com/todos/2",
+    "headers" : { },
+    "body" : { },
+    "assertions" : { },
+    "extractors" : { }
+  } ]
+} ]
